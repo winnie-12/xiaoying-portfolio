@@ -5,7 +5,7 @@ export const profile = {
   email: 'xiaoyingtai12@gmail.com',
 
   // Put your photo at public/avatar.jpg. If missing, the placeholder is shown.
-  avatar: '/avatar.jpg',
+  avatar: '/photo_xy.jpeg',
   avatarFallback: '/avatar-placeholder.svg',
 
   // Put your resume at public/resume.pdf
