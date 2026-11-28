@@ -1,7 +1,7 @@
 // Personal info — edit here, components read from this file.
 export const profile = {
   name: 'Tai Xiao Ying',
-  role: 'Computer Science Student',
+  role: 'Fresh Graduate | Computer Science',
   email: 'xiaoyingtai12@gmail.com',
 
   // Put your photo at public/avatar.jpg. If missing, the placeholder is shown.
